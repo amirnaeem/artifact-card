@@ -14,7 +14,7 @@ Inspired by [Artifact](https://artifact.news/).
   <img src="https://threejsresources.com/logo.svg" alt="Three.js Resources Logo" style="width: 20px; height: 20px; object-fit: contain; filter: brightness(0) invert(1);" />
   <div style="display: flex; flex-direction: column; line-height: 1.1;">
     <span style="color: #f3f3ed; font-weight: 400; font-size: 10px;">Featured on</span>
-    <span style="color: #dcd0ff; font-weight: 600; font-size: 12px;">Three.js Resources</span>
+    <span style="color: #ffd36e; font-weight: 600; font-size: 12px;">Three.js Resources</span>
   </div>
 </a>
 
